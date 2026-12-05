@@ -14,3 +14,8 @@ build/
 *.keychain
 *.keychain-db
 *.mobileprovision
+
+# Secrets: never commit keys, keystores, signing material or env files
+*.jks
+*.keystore
+key.properties
